@@ -1,0 +1,7 @@
+
+# robots.txt for http://invisiblemaster.com/
+
+
+Allow: *
+
+sitemap: http://cdn.attracta.com/sitemap/421307.xml.gz
